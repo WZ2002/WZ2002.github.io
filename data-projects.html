@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>document.documentElement.classList.add('js')</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data Projects, Yunzhi (Wendy) Zhang</title>
+<meta name="description" content="Data projects by Yunzhi (Wendy) Zhang: analysis and dashboards built with public and administrative data in R, Python, SQL and Tableau.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=13">
+</head>
+<body>
+<div class="topbar"></div>
+<header class="nav"><div class="wrap nav-inner">
+  <a class="brand" href="index.html">Yunzhi <span>Zhang</span></a>
+  <nav class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="research.html">Research</a>
+    <a class="active" href="data-projects.html">Data projects</a>
+    <a href="projects.html">Leadership &amp; service</a>
+  </nav>
+</div></header>
+
+<main>
+<section class="data-sec"><div class="wrap">
+  <div class="sec-head reveal"><p class="kicker"><span class="sec-num">01</span> Data projects</p><h2>From records to findings</h2><div class="rule"></div>
+    <p class="lead" style="margin-top:1.3rem">Empirical work with public and administrative data, from cleaning and validity checks to findings and their limits.</p>
+  </div>
+
+  <article class="data-feature reveal">
+    <div class="df-main">
+      <p class="df-label">Featured analysis</p>
+      <h3 class="df-title">Heat Events and Heat Mortality: California vs. Arizona, 2007–2025</h3>
+      <p class="df-meta">UC Berkeley · NOAA Storm Events data · R, SQL, Tableau · 2026</p>
+      <p class="df-d">California and Arizona recorded similar numbers of heat events, yet Arizona recorded about 20 times more deaths per event. To test whether the gap reflected mortality or measurement, I read the event narratives alongside the numeric fields and traced how each state's deaths entered the record. Explored first in Tableau, then analyzed in R and SQL.</p>
+      <a class="btn btn-primary" href="projects/heat-mortality-analysis.html" target="_blank" rel="noopener">View the full analysis &rarr;</a>
+    </div>
+    <ul class="df-figs">
+      <li><p class="df-n">~20&times;</p><p class="df-c">more recorded deaths per heat event in Arizona than in California (1.04 vs. 0.05)</p></li>
+      <li><p class="df-n">2018</p><p class="df-c">Arizona's recorded deaths jump as Maricopa County's health department begins supplying death counts</p></li>
+      <li><p class="df-n">~99</p><p class="df-c">confirmed or possible heat deaths named in 2007–2010 narratives but recorded as zero</p></li>
+    </ul>
+  </article>
+
+  <article class="data-feature reveal" style="margin-top:2.2rem">
+    <div class="df-main">
+      <p class="df-label">Operational dashboard</p>
+      <h3 class="df-title">Where to Send the Vans: East Bay Bike-Share Rebalancing</h3>
+      <p class="df-meta">UC Berkeley · Bay Wheels trip data · Python, Tableau · 2026</p>
+      <p class="df-d">A dashboard for a bike-share operations team that has to decide each day where to send its rebalancing vans. I split every trip into a departure and an arrival, measured each station's average net change in bikes by time of day, and flagged the stations that regularly run short or fill up. The dashboard shows where the problem stations are, how large the gap is, and at what hour it appears.</p>
+      <a class="btn btn-primary" href="projects/bike-rebalancing-dashboard.html">View the dashboard &rarr;</a>
+    </div>
+    <ul class="df-figs">
+      <li><p class="df-n">15</p><p class="df-c">stations that lose three or more bikes on a typical weekday morning, while 17 others gain three or more</p></li>
+      <li><p class="df-n">+19</p><p class="df-c">bikes accumulate at MacArthur BART between 6 and 10am on weekdays, and about 18 leave again between 3 and 8pm</p></li>
+      <li><p class="df-n">~1,870</p><p class="df-c">trips per day across 167 East Bay stations in the four weeks covered</p></li>
+    </ul>
+  </article>
+
+  <p class="df-label reveal" style="margin-top:3rem">In progress</p>
+  <div class="data-ongoing reveal">
+    <div class="do-item">
+      <p class="do-m">UC Berkeley · Python</p>
+      <h3 class="do-t">How users prompt LLMs</h3>
+      <p class="do-d">Analyzing how users frame requests and give feedback in similar AI-assisted writing tasks, and how these patterns relate to response quality, across 837,989 conversations in the public WildChat-1M dataset.</p>
+    </div>
+    <div class="do-item">
+      <p class="do-m">UC Berkeley · R</p>
+      <h3 class="do-t">AI incidents and company responses</h3>
+      <p class="do-d">Studying incident frequency and subsequent legal actions by AI companies across approximately 2,000 reports from the AI Incident Database, re-linking many-to-many incident–report records to compare responses across risk categories and severity levels.</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="statement reveal"><div class="wrap">
+  <p class="kicker">Get in touch</p>
+  <h2 class="statement-h">Let's talk.</h2>
+  <p class="lead" style="margin-bottom:1.7rem">Open to roles and collaboration in AI governance, safety, and policy.</p>
+  <a class="statement-link" href="mailto:wendyzhang20021111@gmail.com">wendyzhang20021111@gmail.com &rarr;</a>
+</div></section>
+</main>
+
+<footer class="foot"><div class="wrap">
+  <div class="foot-inner">
+    <div>
+      <p class="foot-name">Yunzhi (Wendy) Zhang</p>
+      <p class="foot-sub">AI governance &amp; safety policy researcher · Berkeley, California</p>
+    </div>
+    <div class="foot-social">
+      <a href="mailto:wendyzhang20021111@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
+      <a href="https://www.linkedin.com/in/yunzhi-zhang-393a45335/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14zM8.34 9.5H5.67V18h2.67V9.5zM7 5.9A1.55 1.55 0 1 0 7 9a1.55 1.55 0 0 0 0-3.1zM18.33 18v-4.66c0-2.4-1.28-3.52-3-3.52-1.38 0-2 .76-2.34 1.3V9.5h-2.66V18h2.66v-4.2c0-1.1.21-2.17 1.58-2.17 1.35 0 1.37 1.26 1.37 2.24V18z"/></svg></a>
+      <a href="https://github.com/WZ2002" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.58 2 12.25c0 4.53 2.87 8.37 6.84 9.73.5.1.68-.22.68-.49v-1.7c-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.1-1.5-1.1-1.5-.91-.63.07-.62.07-.62 1 .07 1.53 1.06 1.53 1.06.9 1.57 2.36 1.12 2.94.85.09-.66.35-1.12.63-1.37-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.7 0 0 .84-.28 2.75 1.05A9.4 9.4 0 0 1 12 6.85c.85 0 1.71.12 2.51.34 1.91-1.33 2.75-1.05 2.75-1.05.55 1.4.2 2.44.1 2.7.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.81-4.57 5.06.36.32.68.94.68 1.9v2.82c0 .27.18.6.69.49A10.26 10.26 0 0 0 22 12.25C22 6.58 17.52 2 12 2z"/></svg></a>
+    </div>
+  </div>
+  <p class="foot-copy">© 2026 Yunzhi Zhang · wz2002.github.io</p>
+</div></footer>
+<script src="main.js"></script>
+</body>
+</html>

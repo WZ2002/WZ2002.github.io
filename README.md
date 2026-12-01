@@ -17,7 +17,6 @@ acrosslines-site/
 ├── main.js                 Scroll-reveal
 ├── .nojekyll               Tells GitHub Pages to serve files as-is (skip Jekyll)
 └── assets/
-    ├── Yunzhi-Zhang-Resume.pdf   linked by every "Résumé" button
     └── about.jpg                 the photo on the About page
 ```
 
@@ -55,10 +54,8 @@ Then hard-refresh https://wz2002.github.io/ (Cmd+Shift+R).
 ## Updating content
 - **Text / links:** edit the `.html` files directly.
 - **Photo:** replace `assets/about.jpg` (keep the same filename).
-- **Résumé:** replace `assets/Yunzhi-Zhang-Resume.pdf` (keep the same filename) — every "Résumé" link keeps working.
 - **Styling:** colors live in `:root` at the top of `styles.css` (change `--accent` / `--gold` to re-theme). After editing `styles.css`, bump the `?v=N` number in the `<link rel="stylesheet" ...>` of any page you changed, so browsers fetch the new CSS instead of a cached copy.
 - Fonts (Fraunces + Inter + JetBrains Mono) load from Google Fonts.
 
 ## Notes
-- The résumé stays AI-focused; the site routes energy/regulatory and independent-commentary pieces to their own sections.
 - Contact is by email (no form): wendyzhang20021111@gmail.com, plus the footer links (LinkedIn, GitHub).
